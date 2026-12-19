@@ -2,7 +2,7 @@
 English to Sanskrit Quiz
 
 Just a simple program to test you're Sanskrit and Devangari skills.  I just made it for fun and (re)learn how to use Java.
-Hope it's of some use to someone oneday.
+Hope it's of some use to someone oneday.  It's far from the be all and end all of computer programming or learning languages.
 
 Ty
 
@@ -22,16 +22,34 @@ https://www.youtube.com/watch?v=toN-KtaORIs
 ---------------------------------------------
 Linux
 
+Min version of java to compile and run.
+
+Check you're version of javac and java
+
+java -v
+
+javac -v
+
+
+To compile:
+javac TyQuiz.class TyDB.class TyGetRandomNumbers.java
+
+To Run:
+java TyQuiz
+
+You may need to upgrade your versions if you get an error.
+
 
 ----------------------
 Mac
-
+Have not done any testing as yet.
 
 
 ---------------------------
 Windows
 
-If you are using Windows Power shell you'll need to enable UTF8 to display Devangari.
+If you are using Windows Power shell you'll need to enable UTF8 to display Devangari. The following command will
+enable UTF8 to display Devangari else the characters will appear as ??????
 
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 [Console]::InputEncoding  = [System.Text.Encoding]::UTF8
