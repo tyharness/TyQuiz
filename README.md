@@ -48,6 +48,25 @@ Have not done any testing as yet.
 ---------------------------
 Windows
 
+The pc wouldn't compile so I had to update java
+
+download
+
+microsoft-jdk-25.0.5.1-windows-x64.msi
+
+double click to install and then
+
+PS C:\ty\TyQuiz1> java -version
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Microsoft-16142610 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Microsoft-16142610 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+PS C:\ty\TyQuiz1>
+
+from there I was able to compile and run
+
+
+
+
 If you are using Windows Power shell you'll need to enable UTF8 to display Devangari. The following command will
 enable UTF8 to display Devangari else the characters will appear as ??????
 
