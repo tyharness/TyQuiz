@@ -71,5 +71,11 @@ If you are using Windows Power shell you'll need to enable UTF8 to display Devan
 enable UTF8 to display Devangari else the characters will appear as ??????
 
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+
 [Console]::InputEncoding  = [System.Text.Encoding]::UTF8
+
 $OutputEncoding = [System.Text.Encoding]::UTF8
+
+
+
+
