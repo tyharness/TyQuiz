@@ -43,6 +43,13 @@ You may need to upgrade your versions if you get an error.
 ----------------------
 Mac
 Have not done any testing as yet.
+check if you've got java already installed:
+bash
+java -v
+
+if no (and provided you've got brew installed brew -v)
+bash
+brew install openjdk
 
 
 ---------------------------
