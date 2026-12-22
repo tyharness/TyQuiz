@@ -1,3 +1,8 @@
+/*
+ * For instructions see TyQuiz.java
+ */
+
+
 //package tyharness108;
 
 
@@ -34,8 +39,7 @@ entryList = tempList;
 }
 
 
-  
-  public void addentry(String A, String B){
+public void addentry(String A, String B){
    
     if (k == entryList.length) {
        // System.out.println(entryList.length + " need to resize the array up");
@@ -50,7 +54,6 @@ entryList = tempList;
     k++;
     
   }
-
 
   public entry getEntry(int index){  
    entry e = new entry();
@@ -150,7 +153,8 @@ System.out.print("\033[H\033[2J");
 System.out.flush();
 
 System.out.println("Final score = " + score + " out of " + (m+1)  );
-if(score==5){System.out.println("Well done.  You're on the way to becomming a Sanskrit genuis..");}
+if(score==4){System.out.println("Pretty Good.");}
+if(score==5){System.out.println("Well done.  You're on the way to becomming a Sanskrit genuis!");}
 }
 
 
@@ -218,20 +222,8 @@ private boolean getYesNo(Scanner scanner, String prompt) {
 }
 
 
-  public void main(){
+  public void main(String[] args){
     
-   /* 
-    System.out.println("TyDB ");
-    System.out.println("EntryListLength "+ entryList.length + " " + entryListLength());
-    addentry("ty","harness");
-    addentry("bob","monkhouse");
-    addentry("alice","house");
-    addentry("jim","monk");
-    addentry("ty","harness");
-    addentry("bob","monkhouse");
-
-    listEntries();
-*/
   }
 
 }

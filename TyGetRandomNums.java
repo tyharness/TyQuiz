@@ -1,3 +1,7 @@
+/*
+ * For instructions see TyQuiz.java
+ */
+ 
 //package tyharness108;
 
 public class TyGetRandomNums{
