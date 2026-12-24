@@ -1,7 +1,7 @@
 # TyQuiz
 English to Sanskrit Quiz
 
-Just a simple program to test you're Sanskrit and Devangari skills.  I just made it for fun and (re)learn how to use Java.
+Just a simple program to test you're Sanskrit and Devangari skills.  I just made it for fun and to (re)learn how to use Java.
 Hope it's of some use to someone oneday.  It's far from the be all and end all of computer programming or learning languages.
 
 Ty
@@ -18,6 +18,14 @@ https://www.youtube.com/watch?v=xQ9ZgxMiVVk
 https://www.youtube.com/watch?v=oqzGgKWER8w
 
 https://www.youtube.com/watch?v=toN-KtaORIs
+
+---------------------------------------------
+Java is a computer programming language.  What's clever is the code is the same for every platform:
+windows, linux etc.  A virtual microprocessor Java Runtimes can be installed on each platform.
+Makes a lot of sense if you don't need to target specific bells and whistles on the latest cpu's.
+
+It does mean you may have to ins
+
 
 ---------------------------------------------
 Linux
