@@ -1,8 +1,9 @@
 # TyQuiz
-English to Sanskrit Quiz
+English to Sanskrit Quiz  ---- TySanskritQuiz.jar --- java archive resource
 
 Just a simple program to test you're Sanskrit and Devangari skills.  I just made it for fun and to (re)learn how to use Java.
-Hope it's of some use to someone oneday.  It's far from the be all and end all of computer programming or learning languages.
+It's far from the be all and end all of computer programming or learning languages. To me Java is a simple fun language that reminds me of when I first learnt BASIC and PASCAL.
+Hope it's of some use to someone oneday.  
 
 Ty
 
@@ -22,14 +23,21 @@ https://www.youtube.com/watch?v=toN-KtaORIs
 ---------------------------------------------
 Java is a computer programming language.  What's clever is the code is the same for every platform:
 windows, linux etc.  A virtual microprocessor Java Runtimes can be installed on each platform.
-Makes a lot of sense if you don't need to target specific bells and whistles on the latest cpu's.
+makes a lot of sense if you don't need to target specific 'bells and whistles' on the latest cpu's.
 
-It does mean you may have to ins
+It does mean you may to check if you have Java installed by opening a terminal window and type
 
+java --version
+
+and then to run the program:
+java -jar TySanskritQuiz.jar
+
+I've compiled the files using version XX so if you version is older it will not run.
+You could upgrade to the latest java runtimes or you can download all the files and follow the 
+compile instructions below.
 
 ---------------------------------------------
 Linux
-
 Min version of java to compile and run.
 
 Check you're version of javac and java
@@ -50,7 +58,7 @@ You may need to upgrade your versions if you get an error.
 
 ----------------------
 Mac
-Have not done any testing as yet.
+I have not done any testing as yet.
 check if you've got java already installed:
 bash
 java -v
@@ -91,6 +99,19 @@ enable UTF8 to display Devangari else the characters will appear as ??????
 
 $OutputEncoding = [System.Text.Encoding]::UTF8
 
+-------------------------------------------------------------------------
+Android:
+Android is (was) built on Java although there's no mechanism to run jar file.  You can
+download a free app Javadroid from the Playstore.  
+
+https://play.google.com/store/apps/details?id=ru.iiec.jvdroid
+
+To create an Android app it takes an immense IDE
+and thousands of updates per month (it's just not fun).
+
+
+Iphone:
+I don't know - perhaps not as Objective C is the preferred language.
 
 
 
