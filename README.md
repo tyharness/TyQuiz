@@ -106,12 +106,12 @@ download a free app Javadroid from the Playstore.
 
 https://play.google.com/store/apps/details?id=ru.iiec.jvdroid
 
-To create an Android app it takes an immense IDE
-and thousands of updates per month (it's just not fun).
 
-
+------------------------------------------------------------------------------------
 Iphone:
 I don't know - perhaps not as Objective C is the preferred language.
+Found this but don't have an Iphone
+https://apps.apple.com/us/app/jedona-compiler-for-java/id1160423626
 
 
 
